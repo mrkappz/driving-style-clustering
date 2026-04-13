@@ -1,0 +1,3 @@
+model,clusters_found,noise_points,silhouette_score
+DBSCAN,3,1259,0.41860961084000337
+Hierarchical,3,0,0.46295965102018694

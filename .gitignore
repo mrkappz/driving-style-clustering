@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+.mplconfig/
+outputs/streamlit_stdout.log
+outputs/streamlit_stderr.log

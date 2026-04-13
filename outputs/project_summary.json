@@ -1,0 +1,59 @@
+{
+  "project": "Driving Style Clustering (Aggressive vs Eco)",
+  "dataset_rows": 1800,
+  "selected_kmeans_clusters": 3,
+  "selected_kmeans_silhouette": 0.4631,
+  "selection_rationale": "Selected 3 clusters because the elbow curve shows a large inertia drop at k=3 and the silhouette score remains strong enough to preserve the intended eco, moderate, and aggressive business segments.",
+  "top_features": [
+    "aggression_index",
+    "max_acceleration",
+    "avg_acceleration",
+    "speed_std",
+    "jerk_std"
+  ],
+  "model_comparison": [
+    {
+      "model": "DBSCAN",
+      "clusters_found": 3,
+      "noise_points": 1259,
+      "silhouette_score": 0.41860961084000337
+    },
+    {
+      "model": "Hierarchical",
+      "clusters_found": 3,
+      "noise_points": 0,
+      "silhouette_score": 0.46295965102018694
+    }
+  ],
+  "cluster_profiles": [
+    {
+      "cluster": 2,
+      "harsh_brake_rate": 0.09216751281108403,
+      "avg_acceleration": 1.0447874756584266,
+      "jerk_mean": 0.6717455395772225,
+      "speed_std": 4.788966588146344,
+      "avg_speed": 38.18533634045766
+    },
+    {
+      "cluster": 1,
+      "harsh_brake_rate": 0.19288623173921587,
+      "avg_acceleration": 2.0558232174590736,
+      "jerk_mean": 1.4131099686956947,
+      "speed_std": 9.557364399904452,
+      "avg_speed": 55.94078383720646
+    },
+    {
+      "cluster": 0,
+      "harsh_brake_rate": 0.3369536094512522,
+      "avg_acceleration": 3.942394774236424,
+      "jerk_mean": 3.1734239783978087,
+      "speed_std": 19.530246709176964,
+      "avg_speed": 81.9100867198589
+    }
+  ],
+  "deployment_features": [
+    "Interactive risk scoring",
+    "Insurance premium multiplier mapping",
+    "Simulated second-by-second trip trajectories"
+  ]
+}

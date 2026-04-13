@@ -1,0 +1,32 @@
+{
+  "2": {
+    "cluster_id": 2,
+    "driver_label": "Eco-Friendly Driver",
+    "risk_score": 22,
+    "premium_multiplier": 0.92,
+    "harsh_braking_ratio": 0.09216751281108403,
+    "acceleration_intensity": 1.0447874756584266,
+    "jerk_intensity": 0.6717455395772225,
+    "speed_variability": 4.788966588146344
+  },
+  "1": {
+    "cluster_id": 1,
+    "driver_label": "Moderate Driver",
+    "risk_score": 55,
+    "premium_multiplier": 1.1,
+    "harsh_braking_ratio": 0.19288623173921587,
+    "acceleration_intensity": 2.0558232174590736,
+    "jerk_intensity": 1.4131099686956947,
+    "speed_variability": 9.557364399904452
+  },
+  "0": {
+    "cluster_id": 0,
+    "driver_label": "Aggressive Driver",
+    "risk_score": 88,
+    "premium_multiplier": 1.42,
+    "harsh_braking_ratio": 0.3369536094512522,
+    "acceleration_intensity": 3.942394774236424,
+    "jerk_intensity": 3.1734239783978087,
+    "speed_variability": 19.530246709176964
+  }
+}

@@ -1,0 +1,17 @@
+[
+  "avg_acceleration",
+  "max_acceleration",
+  "avg_deceleration",
+  "harsh_braking_count",
+  "avg_speed",
+  "speed_std",
+  "jerk_mean",
+  "jerk_std",
+  "time_interval_sec",
+  "distance_km",
+  "accel_to_brake_ratio",
+  "speed_change_rate",
+  "trip_efficiency",
+  "harsh_brake_rate",
+  "aggression_index"
+]
