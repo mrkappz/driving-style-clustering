@@ -15,42 +15,6 @@ Insurance pricing often depends on historical claims rather than live behavior. 
 - Provide a simple app for interactive predictions.
 - Simulate second-by-second trip behavior for a more intuitive business demo.
 
-## Project Structure
-
-```text
-F:\ev-project
-|-- data
-|   |-- driving_style_synthetic.csv
-|   `-- driver_cluster_results.csv
-|-- models
-|   |-- cluster_metadata.json
-|   |-- feature_columns.json
-|   |-- kmeans_driver_clustering.joblib
-|   `-- preprocessor.joblib
-|-- outputs
-|   |-- cluster_pca_2d.png
-|   |-- cluster_pca_3d.png
-|   |-- cluster_profiles.csv
-|   |-- cluster_tsne_2d.png
-|   |-- correlation_heatmap.png
-|   |-- feature_boxplots.png
-|   |-- feature_distributions.png
-|   |-- feature_importance.csv
-|   |-- feature_importance.png
-|   |-- hierarchical_dendrogram.png
-|   |-- kmeans_evaluation.csv
-|   |-- kmeans_model_selection.png
-|   |-- model_comparison.csv
-|   |-- simulated_trip_dashboard.png
-|   `-- project_summary.json
-|-- src
-|   `-- pipeline.py
-|-- REPORT.md
-|-- README.md
-|-- requirements.txt
-`-- streamlit_app.py
-```
-
 ## Dataset
 
 The project generates a synthetic dataset of 1,800 driver sessions with these features:
