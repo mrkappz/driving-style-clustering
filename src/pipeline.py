@@ -315,7 +315,7 @@ def create_driver_output(
     output["premium_multiplier"] = output["cluster"].map(
         {cluster_id: summary.premium_multiplier for cluster_id, summary in metadata.items()}
     )
-    output["estimated_monthly_premium"] = (120 * output["premium_multiplier"]).round(2)
+    output["estimated_monthly_premium"] = (12000 * output["premium_multiplier"]).round(2)
     output["insurance_band"] = pd.cut(
         output["risk_score"],
         bins=[0, 35, 70, 100],

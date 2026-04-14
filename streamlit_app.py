@@ -138,7 +138,8 @@ def main() -> None:
         jerk_std = st.slider("Jerk Variability", 0.1, 4.0, 1.0, 0.1)
         time_interval_sec = st.slider("Observation Interval (sec)", 5, 40, 20, 1)
         distance_km = st.slider("Distance Traveled (km)", 1.0, 40.0, 14.0, 0.5)
-        base_premium = st.slider("Base Monthly Premium", 50, 500, 120, 5)
+        base_premium = st.slider("Base Monthly Premium (INR)", 4000, 40000, 12000, 500)
+
 
     base_input = pd.DataFrame(
         [
@@ -215,7 +216,7 @@ def main() -> None:
         st.subheader("Dynamic Insurance Pricing View")
         price_col, breakdown_col = st.columns([0.9, 1.1])
         with price_col:
-            st.metric("Projected Monthly Premium", f'${premium_details["monthly_premium"]}')
+            st.metric("Projected Monthly Premium", f'Rs. {premium_details["monthly_premium"]}')
             st.metric("Behavior Loading", f'{premium_details["behavior_loading"]:.2f}x')
             st.metric("Event Loading", f'{premium_details["event_loading"]:.2f}x')
         with breakdown_col:
